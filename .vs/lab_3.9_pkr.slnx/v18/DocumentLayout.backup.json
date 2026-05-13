@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Natalia\\Documents\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u0442\u0430 \u043A\u043E\u043C\u0430\u043D\u0434\u043D\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\lab_3.9_pkr\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{594F2F0A-88D1-4D61-1FA4-616C8BD69637}|..\\UnitTest3.9\\UnitTest3.9.vcxproj|C:\\Users\\Natalia\\Documents\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u0442\u0430 \u043A\u043E\u043C\u0430\u043D\u0434\u043D\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\UnitTest3.9\\UnitTest3.9.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71F825A9-4719-4F58-9DA2-921E9A2F0B4E}|lab_3.9_pkr.vcxproj|C:\\Users\\Natalia\\Documents\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u0442\u0430 \u043A\u043E\u043C\u0430\u043D\u0434\u043D\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\lab_3.9_pkr\\lab_3.9.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{71F825A9-4719-4F58-9DA2-921E9A2F0B4E}|lab_3.9_pkr.vcxproj|solutionrelative:lab_3.9.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest3.9.cpp",
+              "DocumentMoniker": "C:\\Users\\Natalia\\Documents\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u0442\u0430 \u043A\u043E\u043C\u0430\u043D\u0434\u043D\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\UnitTest3.9\\UnitTest3.9.cpp",
+              "RelativeDocumentMoniker": "..\\UnitTest3.9\\UnitTest3.9.cpp",
+              "ToolTip": "C:\\Users\\Natalia\\Documents\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u0442\u0430 \u043A\u043E\u043C\u0430\u043D\u0434\u043D\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\UnitTest3.9\\UnitTest3.9.cpp*",
+              "RelativeToolTip": "..\\UnitTest3.9\\UnitTest3.9.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-13T05:04:46.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "lab_3.9.cpp",
+              "DocumentMoniker": "C:\\Users\\Natalia\\Documents\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u0442\u0430 \u043A\u043E\u043C\u0430\u043D\u0434\u043D\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\lab_3.9_pkr\\lab_3.9.cpp",
+              "RelativeDocumentMoniker": "lab_3.9.cpp",
+              "ToolTip": "C:\\Users\\Natalia\\Documents\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u0442\u0430 \u043A\u043E\u043C\u0430\u043D\u0434\u043D\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\lab_3.9_pkr\\lab_3.9.cpp",
+              "RelativeToolTip": "lab_3.9.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-13T05:04:08.601Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
